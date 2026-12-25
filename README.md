@@ -253,6 +253,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/hadi327/leetcode-projects/tree/master/0380-insert-delete-getrandom-o1) |
 | [0486-predict-the-winner](https://github.com/hadi327/leetcode-projects/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/hadi327/leetcode-projects/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/hadi327/leetcode-projects/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/hadi327/leetcode-projects/tree/master/0728-self-dividing-numbers) |
 | [0837-new-21-game](https://github.com/hadi327/leetcode-projects/tree/master/0837-new-21-game) |
 | [0877-stone-game](https://github.com/hadi327/leetcode-projects/tree/master/0877-stone-game) |
@@ -289,6 +290,7 @@
 | [0136-single-number](https://github.com/hadi327/leetcode-projects/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/hadi327/leetcode-projects/tree/master/0338-counting-bits) |
 | [0645-set-mismatch](https://github.com/hadi327/leetcode-projects/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/hadi327/leetcode-projects/tree/master/0672-bulb-switcher-ii) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/hadi327/leetcode-projects/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/hadi327/leetcode-projects/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1738-find-kth-largest-xor-coordinate-value](https://github.com/hadi327/leetcode-projects/tree/master/1738-find-kth-largest-xor-coordinate-value) |
@@ -848,6 +850,7 @@
 | [0399-evaluate-division](https://github.com/hadi327/leetcode-projects/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/hadi327/leetcode-projects/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/hadi327/leetcode-projects/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/hadi327/leetcode-projects/tree/master/0672-bulb-switcher-ii) |
 | [0753-cracking-the-safe](https://github.com/hadi327/leetcode-projects/tree/master/0753-cracking-the-safe) |
 | [0872-leaf-similar-trees](https://github.com/hadi327/leetcode-projects/tree/master/0872-leaf-similar-trees) |
 | [1192-critical-connections-in-a-network](https://github.com/hadi327/leetcode-projects/tree/master/1192-critical-connections-in-a-network) |
@@ -879,6 +882,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/hadi327/leetcode-projects/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/hadi327/leetcode-projects/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/hadi327/leetcode-projects/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/hadi327/leetcode-projects/tree/master/0672-bulb-switcher-ii) |
 | [0994-rotting-oranges](https://github.com/hadi327/leetcode-projects/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/hadi327/leetcode-projects/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/hadi327/leetcode-projects/tree/master/1267-count-servers-that-communicate) |
